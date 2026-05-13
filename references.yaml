@@ -1,0 +1,14 @@
+limperg2023aesop:
+    type: article
+    title: "Aesop: White-Box Best-First Proof Search for Lean"
+    author: ["Limperg, Jannis", "From, Asta Halkjær"]
+    date: 2023
+    page-range: 253-266
+    parent:
+      type: proceedings
+      title: "CPP 2023: Proceedings of the 12th ACM SIGPLAN International Conference on Certified Programs 
+  and Proofs"
+      publisher: ACM
+      location: Boston, MA, USA
+    serial-number:
+      doi: 10.1145/3573105.3575671
